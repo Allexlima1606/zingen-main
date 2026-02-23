@@ -1,67 +1,53 @@
-# 🎤 Zingen – App de Karaokê com IA
+# 🎤 Zingen – SPA de Karaokê
 
-> 🎶 Aplicativo de karaokê desenvolvido com HTML, CSS e JavaScript, com foco em experiência mobile-first e design moderno.  
-> Projeto hospedado e com demo funcional em GitHub Pages: https://allexlima1606.github.io/zingen-main/
+<p align="center">
+  <img src="images/preview.png" width="900">
+</p>
+
+<p align="center">
+  🚀 Aplicação Web desenvolvida com HTML, CSS e JavaScript  
+  🎯 Arquitetura SPA (Single Page Application)  
+  💻 Projeto focado em experiência do usuário e organização modular
+</p>
+
+---
+
+## 🔗 Demo Online
+
+👉 **Acesse aqui:**  
+https://allexlima1606.github.io/zingen-main/
 
 ---
 
 ## 🧠 Sobre o Projeto
 
-O **Zingen** é um site/aplicativo de karaokê que apresenta:
+O **Zingen** é uma aplicação web inspirada em plataformas de karaokê, desenvolvida com foco em:
 
-- 📚 Biblioteca de músicas pronta para cantar com letra em tempo real  
-- 🎤 Algoritmo que destaca a melodia para facilitar o canto  
-- 🏆 Sistema de pontuação e feedback de performance  
-- 📹 Possibilidade de gravação e compartilhamento  
-- 💡 Designs e layouts focados em usabilidade
+- Estrutura SPA com JavaScript Vanilla
+- Organização modular de páginas
+- Layout moderno e responsivo
+- Código limpo e escalável
+- Boas práticas de frontend
 
-O projeto foi criado com o objetivo de praticar **HTML, CSS moderno e responsividade**, além de fortalecer habilidades em organização de layout e experiência do usuário.
-
----
-
-## 🚀 Demo ao Vivo
-
-🎯 A demo está disponível em:
-
-👉 https://allexlima1606.github.io/zingen-main/
-
-Abra no navegador para testar as funcionalidades e testar o layout responsivo.
+O projeto simula um aplicativo de karaokê com planos, funcionalidades e experiência visual moderna.
 
 ---
 
-## 🛠️ Funcionalidades
+## 🛠 Tecnologias Utilizadas
 
-O aplicativo oferece:
+<p>
+  <img src="https://img.shields.io/badge/HTML5-Structure-orange?logo=html5">
+  <img src="https://img.shields.io/badge/CSS3-Style-blue?logo=css3">
+  <img src="https://img.shields.io/badge/JavaScript-Logic-yellow?logo=javascript">
+  <img src="https://img.shields.io/badge/GitHub%20Pages-Deploy-black?logo=github">
+</p>
 
-✔ Seções principais navegáveis  
-✔ Hero inicial com chamadas de ação  
-✔ Layout responsivo para celulares e desktops  
-✔ Sessões de funcionalidades, planos e download  
-✔ Footer com navegação secundária :contentReference[oaicite:2]{index=2}
-
----
-
-## 🧰 Tecnologias Utilizadas
-
-Este projeto foi construído com:
-
-- **HTML5** – Estrutura semântica do site  
-- **CSS3** – Estilização moderna e responsiva  
-- **Fonts do Google** – Tipografia clean com Inter  
-- **GH Pages** – Hospedagem da demo
+- HTML5 (Semântico)
+- CSS3 (Flexbox + Grid + Responsividade)
+- JavaScript ES6 (Modules + History API)
+- SPA Architecture
+- Git e GitHub
 
 ---
 
-## 📁 Como Usar o Código
-
-Se quiser baixar o projeto e rodar localmente:
-
-```bash
-# Clone o repositório
-git clone https://github.com/allexlima1606/zingen-main.git
-
-# Acesse a pasta do projeto
-cd zingen-main
-
-# Abra no navegador
-abra o arquivo index.html
+## 🧩 Arquitetura do Projeto
