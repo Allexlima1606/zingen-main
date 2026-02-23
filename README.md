@@ -1,7 +1,7 @@
 # 🎤 Zingen – SPA de Karaokê
 
 <p align="center">
-  <img src="images/preview.png" width="900">
+  <img src="assets/images/preview.png" width="900">
 </p>
 
 <p align="center">
