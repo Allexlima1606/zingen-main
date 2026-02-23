@@ -38,13 +38,11 @@ O projeto simula um aplicativo de karaokê com planos, funcionalidades e experi�
 <p>
   <img src="https://img.shields.io/badge/HTML5-Structure-orange?logo=html5">
   <img src="https://img.shields.io/badge/CSS3-Style-blue?logo=css3">
-  <img src="https://img.shields.io/badge/JavaScript-Logic-yellow?logo=javascript">
   <img src="https://img.shields.io/badge/GitHub%20Pages-Deploy-black?logo=github">
 </p>
 
 - HTML5 (Semântico)
 - CSS3 (Flexbox + Grid + Responsividade)
-- JavaScript ES6 (Modules + History API)
 - SPA Architecture
 - Git e GitHub
 
